@@ -1,6 +1,6 @@
 Based on your testing, it's both interesting and counterintuitive that the **pretrained ViT-L/14 (OpenCLIP, trained on LAION-2B)** performed *worse* than the **untrained ViT-B/32 (OpenAI CLIP)** in your task — especially given that the ViT-L/14 model is significantly larger and trained on a broader dataset.
  
-## 🔍 **Performance Comparison Summary**
+## **Performance Comparison Summary**
  
   
  
@@ -34,7 +34,7 @@ LAION-2B (trained)
  
   
   
-## 🧠 Insights and Possible Explanations
+## Insights and Possible Explanations
  
 ### 1. **Overfitting or Dataset Bias (LAION-trained)**
  
